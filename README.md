@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi 👋 I'm Ravi Chand
 
-<!--
-**ravicloudtechai/ravicloudtechai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AWS DevOps Engineer | Terraform | CI/CD | Cloud Automation
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 I’m currently working on AWS infrastructure automation using Terraform and CI/CD pipelines.  
+🌱 I’m currently learning advanced AWS security, ECS/Fargate, and cloud observability.  
+👯 I’m looking to collaborate on DevOps, cloud automation, and open-source infrastructure projects.  
+🤔 I’m looking for help with multi-account AWS architecture and SOC2 best practices.  
+💬 Ask me about AWS, Terraform, CI/CD, Docker, Kubernetes, and monitoring.  
+📫 How to reach me:  
+- LinkedIn: https://www.linkedin.com/in/ravi-chand1600/  
+- Email: chandravi1600@gmail.com/ravicloud.tech.ai@gmail.com
+⚡ Fun fact: I enjoy automating infrastructure and optimizing cloud costs.
